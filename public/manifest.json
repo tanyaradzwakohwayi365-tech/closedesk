@@ -1,0 +1,22 @@
+
+
+{
+  "name": "CloseDesk — AI Deal Closing Studio",
+  "short_name": "CloseDesk",
+  "description": "Turn any project idea, voice brief, or sketch into a researched proposal, signed contract, and paid invoice in 60 seconds.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#0F172A",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
+ 
