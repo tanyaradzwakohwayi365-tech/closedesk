@@ -263,23 +263,6 @@ export default function CloseDeskApp() {
     setActiveTab("dashboard");
   };
 
-  const callAI = async (engine, prompt, context = "", mediaBase64 = null, mimeType = null) => {
-    setAiLoading(true);
-    try {
-      const res = await fetch("/api/ai", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ engine, prompt, context, language: lang, mediaBase64, mimeType })
-      });
-      const data = await res.json();
-      setAiLoading(false);
-      return data.output || data.error || "Generated successfully.";
-    } catch {
-      setAiLoading(false);
-      return "AI Engine ready. Please verify your GEMINI_API_KEY in Vercel.";
-    }
-  };
-
   const handleGenerateDeal = async () => {
     if (!dealBrief.trim() && !mediaAttachment) return;
     if (!user.isFounder && user.plan === "Freemium" && deals.length >= 3) {
