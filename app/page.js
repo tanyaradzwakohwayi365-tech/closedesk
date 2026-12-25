@@ -62,6 +62,10 @@ export default function CloseDeskApp() {
   });
   const [configHistory, setConfigHistory] = useState([]);
   const [founderModal, setFounderModal] = useState(false);
+
+  const [showSplash, setShowSplash] = useState(false);
+
+
   const [founderPassInput, setFounderPassInput] = useState("");
   const [founderError, setFounderError] = useState("");
   const [founderUnlocked, setFounderUnlocked] = useState(false);
