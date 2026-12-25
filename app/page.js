@@ -29,40 +29,7 @@ export default function CloseDeskApp() {
   const [booting, setBooting] = useState(true);
   const [user, setUser] = useState(null);
     const [showSplash, setShowSplash] = useState(false);
-  const [lang, setLang] = useState("English");
-  const [authError, setAuthError] = useState("");
-  const [authName, setAuthName] = useState("");
-  const [authEmail, setAuthEmail] = useState("");
-  const [authPass, setAuthPass] = useState("");
-  const [demoInput, setDemoInput] = useState("");
-  const [demoResult, setDemoResult] = useState("");
-  const [aiLoading, setAiLoading] = useState(false);
-  const [deals, setDeals] = useState([]);
-  const [activeDealId, setActiveDealId] = useState(null);
-  const [portalDeal, setPortalDeal] = useState(null);
-  const [clientName, setClientName] = useState("");
-  const [dealAmount, setDealAmount] = useState("2,500");
-  const [dealBrief, setDealBrief] = useState("");
-  const [dealOutput, setDealOutput] = useState("");
-  const [prevOutput, setPrevOutput] = useState("");
-  const [mediaAttachment, setMediaAttachment] = useState(null);
-  const [taxRate, setTaxRate] = useState("0");
-  const [mobileBuilderTab, setMobileBuilderTab] = useState("input");
-  const [followUpText, setFollowUpText] = useState("");
-  const [benchmarkText, setBenchmarkText] = useState("");
-  const [conciergeQ, setConciergeQ] = useState("");
-  const [conciergeA, setConciergeA] = useState("");
-  const [signatureName, setSignatureName] = useState("");
-  const [globalBanner, setGlobalBanner] = useState("");
-  const [founderUnlocked, setFounderUnlocked] = useState(false);
-  const [showFounderPrompt, setShowFounderPrompt] = useState(false);
-  const [founderPassInput, setFounderPassInput] = useState("");
-  const [founderError, setFounderError] = useState("");
-  const [founderStats, setFounderStats] = useState({ totalUsers: 142, monthlySubs: 28, yearlySubs: 19, lifetimeSubs: 11 });
-  const [founderBriefing, setFounderBriefing] = useState("");
-
- 
-
+  
   const [activeTab, setActiveTab] = useState("dashboard"); // dashboard | templates | builder | portal | settings | founder
   const [language, setLanguage] = useState("English");
   const [installPrompt, setInstallPrompt] = useState(null);
