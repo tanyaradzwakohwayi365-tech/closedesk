@@ -29,7 +29,9 @@ export default function CloseDeskApp() {
   const [booting, setBooting] = useState(true);
   const [user, setUser] = useState(null);
     const [showSplash, setShowSplash] = useState(false);
-  
+   const [lang, setLang] = useState("English");
+  const [installPrompt, setInstallPrompt] = useState(null);
+
   const [activeTab, setActiveTab] = useState("dashboard"); // dashboard | templates | builder | portal | settings | founder
   const [language, setLanguage] = useState("English");
   const [installPrompt, setInstallPrompt] = useState(null);
