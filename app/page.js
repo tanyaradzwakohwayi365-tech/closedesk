@@ -351,10 +351,10 @@ export default function CloseDeskApp() {
       setShowFounderPrompt(false);
       setFounderPassInput("");
       setActiveTab("founder");
-    } else {
-      setFounderError(data.error || "Incorrect Founder password. Access denied.'"]
-                      }
-  };
+       } else {
+      setFounderError(data.error || "Incorrect Founder password. Access denied.");
+    }
+  };  
     
 
   const speakText = (text) => {
