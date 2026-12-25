@@ -44,7 +44,7 @@ export async function POST(req) {
 
     // Enable Google Search Grounding for Deep Research & Market Benchmarks
     const modelConfig = {
-      model: "gemini-2.5-flash",
+      model: "gemini-3.5-flash-lite",
       systemInstruction
     };
     if (engine === "deep_research") {
