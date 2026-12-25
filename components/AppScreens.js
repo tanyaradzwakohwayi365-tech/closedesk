@@ -249,8 +249,8 @@ export default function CloseDeskStudio() {
               {installPrompt && (
                 <button onClick={() => installPrompt.prompt()} className="text-xs font-semibold bg-slate-100 hover:bg-slate-200 px-3 py-2 rounded-lg">Install App</button>
               )}
-              <button onClick={() => { setAuthError(""); setAuthMode("signin"); }} className="text-xs sm:text-sm font-semibold px-3 py-2 rounded-lg hover:bg-slate-100">Sign In</button>
-              <button onClick={() => { setAuthError(""); setAuthMode("signup"); }} className="text-xs sm:text-sm font-semibold bg-[#10B981] hover:bg-emerald-600 text-white px-3.5 py-2 rounded-lg">Sign Up Free</button>
+              <button onClick={() => { setAuthError(""); setAuthModal("signin"); }} className="text-xs sm:text-sm font-semibold px-3 py-2 rounded-lg hover:bg-slate-100">Sign In</button>
+              <button onClick={() => { setAuthError(""); setAuthModal("signup"); }} className="text-xs sm:text-sm font-semibold bg-[#10B981] hover:bg-emerald-600 text-white px-3.5 py-2 rounded-lg">Sign Up Free</button>
             </div>
           </div>
         </header>
@@ -266,7 +266,7 @@ export default function CloseDeskStudio() {
             Speak, upload a brief, or type one sentence. CloseDesk's 15 built-in AI engines research your client, write the full scope, design visuals, and create a live e-signature link in 100+ languages.
           </p>
           <div className="flex flex-wrap justify-center gap-3 mb-10">
-            <button onClick={() => { setAuthError(""); setAuthMode("signup"); }} className="bg-[#10B981] hover:bg-emerald-600 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg">Start Free — Sign Up</button>
+            <button onClick={() => { setAuthError(""); setAuthModal("signup"); }} className="bg-[#10B981] hover:bg-emerald-600 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg">Start Free — Sign Up</button>
      <button onClick={() => { setAuthError(""); setAuthModal("signin"); }} className="bg-[#0F172A] text-white font-semibold px-6 py-3.5 rounded-xl">
               Sign In to Workspace
             </button>
